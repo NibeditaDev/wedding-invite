@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+@theme {
+  --font-script: "Allura", cursive;
+  --font-serif: "Cormorant Garamond", serif;
+  --font-sans: "Montserrat", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@keyframes fallSparkle {
+  0% {
+    transform: translateY(-20px) translateX(0px) scale(0.8);
+    opacity: 0;
+  }
+  20% {
+    opacity: 0.95;
+  }
+  80% {
+    opacity: 0.85;
+  }
+  100% {
+    transform: translateY(140px) translateX(12px) scale(1.2);
+    opacity: 0;
+  }
+}
+
+.animate-sparkle {
+  animation: fallSparkle linear infinite;
+}
